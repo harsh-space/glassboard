@@ -1,10 +1,5 @@
 # TaskFlow Pro ![Hackathon Project](https://img.shields.io/badge/type-Hackathon%20Project-orange)
 ## A Dependency-Aware Execution Engine for Project Kanban Boards, with Non-Compounding Scheduling and a Guardrailed AI Copilot
-
-**Live Demo Links:**
-- **App:** [glassboard-umber.vercel.app](https://glassboard-umber.vercel.app) — click **"Continue as Guest / View Demo Board"** for zero-friction access to the canonical seeded board.
-- **API Docs:** [glassboard-backend.onrender.com/docs](https://glassboard-backend.onrender.com/docs) — interactive Swagger UI for the live deployment.
-- **Submission branch:** `main`
   
 **Demo Video:** [Demo](https://github.com/user-attachments/assets/8f78c0bb-90a5-476c-9a0e-6fc19634090c)
 
